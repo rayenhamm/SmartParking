@@ -1,0 +1,25 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.log
+dist/
+build/
+.expo/
+.expo-shared/
+web-build/
+coverage/
+.DS_Store
+Thumbs.db
+# Sauvegardes
+mobile_backup/
+mobile_git_backup/
+
+# Bases de données locales
+*.db
+*.sqlite
+*.sqlite3
+
+# SQLite temporary files
+*.db-shm
+*.db-wal
